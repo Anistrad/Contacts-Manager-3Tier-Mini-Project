@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Contacts BL/Contacts BL.csproj" Id="0a1987ed-1d03-4324-83c7-7b8450947d13" />
+  <Project Path="../Contacts DAL/Contacts DAL.csproj" Id="1ccba4b0-9fef-4360-b78f-bb4b3cee2846" />
+  <Project Path="Mini 3 Tier Contacts Manager.csproj" Id="b65cfb3d-dee2-451f-b97b-aa0e25754e4c" />
+</Solution>
