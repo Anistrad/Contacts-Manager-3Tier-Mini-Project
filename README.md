@@ -34,6 +34,17 @@ The solution is strictly separated into three independent layers to ensure scala
 - **Context Menu Integration:** Right-click support on `DataGridView` rows for quick **Edit** and **Delete** actions.
 - **Database Persistence:** Full integration with SQL Server relational tables (`Contacts` and `Countries`).
 
+
+---
+
+# 🎥 Demo Video
+
+A quick walkthrough demonstrating the application's core features, including viewing, adding, editing, and deleting contacts, as well as profile image handling and real-time SQL Server database persistence:
+
+
+https://github.com/user-attachments/assets/89fd2182-e14f-4b19-a469-ccebe6ef1244
+
+
 ---
 
 # 🛠️ Technologies Used
